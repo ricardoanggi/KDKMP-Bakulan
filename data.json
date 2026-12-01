@@ -253,7 +253,7 @@
     },
     {
       "name": "Caffino milky espresso",
-      "price": 5500,
+      "price": 6000,
       "category": "minuman-jelly",
       "category_label": "Minuman & Jelly",
       "image": "assets/produk/caffino-milky-espresso.jpg",
@@ -261,7 +261,7 @@
     },
     {
       "name": "Caffino oat marie latte",
-      "price": 5500,
+      "price": 6000,
       "category": "minuman-jelly",
       "category_label": "Minuman & Jelly",
       "image": "assets/produk/caffino-oat-marie.jpg",
@@ -269,7 +269,7 @@
     },
     {
       "name": "Caffino oat cappuccino",
-      "price": 5500,
+      "price": 6000,
       "category": "minuman-jelly",
       "category_label": "Minuman & Jelly",
       "image": "assets/produk/caffino-oat-cappuccino.jpg",
@@ -277,15 +277,38 @@
     },
     {
       "name": "Hydroplus isotonic 350 ml",
-      "price": 4500,
+      "price": 5000,
       "category": "minuman-jelly",
       "category_label": "Minuman & Jelly",
       "image": "assets/produk/hydroplus-isotonic.jpg",
       "emoji": "🛒"
     },
     {
+      "name": "Cleo air mineral mini 220 ml",
+      "price": 1000,
+      "category": "minuman-jelly",
+      "category_label": "Minuman & Jelly",
+      "image": "assets/produk/cleo-220ml.jpg",
+      "emoji": "🛒"
+    },
+    {
+      "name": "Cleo air mineral ecolite 500 ml",
+      "price": 1700,
+      "category": "minuman-jelly",
+      "category_label": "Minuman & Jelly",
+      "image": "assets/produk/cleo-500ml.jpg",
+      "emoji": "🛒"
+    },{
+      "name": "Cleo air mineral 1 Liter",
+      "price": 3700,
+      "category": "minuman-jelly",
+      "category_label": "Minuman & Jelly",
+      "image": "assets/produk/cleo-1lt.jpg",
+      "emoji": "🛒"
+    },
+    {
       "name": "Tubruk gajah manis rtg (12x10)",
-      "price": 15000,
+      "price": 16500,
       "category": "kopi-teh-susu",
       "category_label": "Kopi, Teh & Susu",
       "image": "assets/produk/tubruk-gajah-manis.jpg",
@@ -325,7 +348,7 @@
     },
     {
       "name": "FOX'S berries oval candy",
-      "price": 6500,
+      "price": 7000,
       "category": "permen",
       "category_label": "Permen",
       "image": "assets/produk/fox-berries.jpg",
@@ -333,7 +356,7 @@
     },
         {
       "name": "FOX'S Fruits oval candy",
-      "price": 6500,
+      "price": 7000,
       "category": "permen",
       "category_label": "Permen",
       "image": "assets/produk/fox-fruits.jpg",
