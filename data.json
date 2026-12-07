@@ -3,10 +3,23 @@
   "products": [
     {
       "name": "Beras SPHP 5 kg",
-      "price": 58000,
+      "price": 59000,
       "category": "barang-subsidi",
       "category_label": "Barang Subsidi",
       "image": "assets/produk/beras-sphp.jpeg",
+      "emoji": "🌾",
+      "featured": true,
+      "terms": [
+        "Maks. 1 pcs/customer/hari.",
+        "Pembeli wajib membawa FC KK dan KTP asli."
+      ]
+    },
+    {
+      "name": "Minyakita 1 L",
+      "price": 15700,
+      "category": "barang-subsidi",
+      "category_label": "Barang Subsidi",
+      "image": "assets/produk/minyakita.jpg",
       "emoji": "🌾",
       "featured": true,
       "terms": [
