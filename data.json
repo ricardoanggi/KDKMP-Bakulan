@@ -303,6 +303,14 @@
       "image": "assets/produk/caffino-oat-cappuccino.jpg",
       "emoji": "🛒"
     },
+        {
+      "name": "Golda cappuccino",
+      "price": 3500,
+      "category": "minuman-jelly",
+      "category_label": "Minuman & Jelly",
+      "image": "assets/produk/Golda-cappuccino.jpg",
+      "emoji": "🛒"
+    },
     {
       "name": "Hydroplus isotonic 350 ml",
       "price": 5000,
