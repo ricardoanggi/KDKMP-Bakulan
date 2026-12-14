@@ -87,6 +87,21 @@
       "category_label": "Mie",
       "image": "assets/produk/sedaap-mie-goreng.jpg",
       "emoji": "🛒"
+    },    {
+      "name": "Sedaap mie ayam bawang",
+      "price": 2800,
+      "category": "mie-instan",
+      "category_label": "Mie",
+      "image": "assets/produk/Sedaap-mie-ayam-bawang.jpg",
+      "emoji": "🛒"
+    },
+        {
+      "name": "Sedaap mie soto",
+      "price": 2800,
+      "category": "mie-instan",
+      "category_label": "Mie",
+      "image": "assets/produk/Sedaap-mie-soto.jpg",
+      "emoji": "🛒"
     },
     {
       "name": "Indomie goreng ayam geprek",
